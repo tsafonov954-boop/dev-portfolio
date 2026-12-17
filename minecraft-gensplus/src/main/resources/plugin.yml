@@ -1,0 +1,23 @@
+name: GensPlus
+version: '${project.version}'
+main: dev.gensplus.GensPlus
+api-version: '1.21'
+description: Gens gamemode core. Generators drop items, upgrade them, sell drops.
+commands:
+  gens:
+    description: Generator commands
+    usage: /gens <list|give|money|reload>
+  sell:
+    description: Sell all generator drops in your inventory
+    usage: /sell
+  balance:
+    description: Show your balance
+    usage: /balance
+    aliases: [bal]
+permissions:
+  gens.use:
+    default: true
+  gens.admin:
+    default: op
+  gens.limit.unlimited:
+    default: op

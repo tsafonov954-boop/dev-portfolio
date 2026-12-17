@@ -1,0 +1,53 @@
+# How many generators a player can place.
+# Give gens.limit.<number> (for example gens.limit.25) to raise it per rank, gens.limit.unlimited for no limit.
+default-limit: 10
+# Generators only drop items while their owner is online.
+only-when-owner-online: true
+start-balance: 0.0
+# Tier 1 is the first entry. Shift + right click your generator to upgrade to the next tier.
+# block: what the generator looks like, drop: what it spawns on top of itself.
+tiers:
+  - name: "&8Coal Gen"
+    block: COAL_ORE
+    drop: COAL
+    interval-seconds: 5
+    sell-price: 1.0
+    upgrade-cost: 100.0
+  - name: "&fIron Gen"
+    block: IRON_ORE
+    drop: IRON_INGOT
+    interval-seconds: 5
+    sell-price: 3.0
+    upgrade-cost: 500.0
+  - name: "&6Gold Gen"
+    block: GOLD_ORE
+    drop: GOLD_INGOT
+    interval-seconds: 4
+    sell-price: 8.0
+    upgrade-cost: 2500.0
+  - name: "&bDiamond Gen"
+    block: DIAMOND_ORE
+    drop: DIAMOND
+    interval-seconds: 4
+    sell-price: 25.0
+    upgrade-cost: 10000.0
+  - name: "&aEmerald Gen"
+    block: EMERALD_ORE
+    drop: EMERALD
+    interval-seconds: 3
+    sell-price: 80.0
+    upgrade-cost: 0.0
+messages:
+  prefix: "&6[Gens] &r"
+  placed: "&aPlaced %tier%&a. (%count%/%limit%)"
+  limit-reached: "&cYou reached your generator limit (%limit%)."
+  picked-up: "&ePicked up %tier%&e."
+  not-owner: "&cThis generator belongs to someone else."
+  upgraded: "&aUpgraded to %tier%&a for $%cost%."
+  max-tier: "&eThis generator is already max tier."
+  not-enough-money: "&cYou need $%cost% to upgrade (you have $%balance%)."
+  sold: "&aSold %amount% items for $%money%. Balance: $%balance%"
+  nothing-to-sell: "&eYou have no generator drops to sell."
+  balance: "&eBalance: &a$%balance%"
+  given: "&aGave %amount%x %tier%&a to %player%."
+  money-given: "&aAdded $%money% to %player%."

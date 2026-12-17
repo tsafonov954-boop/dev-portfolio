@@ -1,9 +1,10 @@
 # Portfolio — small tools that save time
 
-Four working examples. Each folder has its own README and setup steps.
+Five working examples. Each folder has its own README and setup steps.
 
 | Project | Stack | What it shows |
 |---|---|---|
+| [KothOrigins](minecraft-kothorigins) | Java 21, Paper 1.21, Geyser/Floodgate | Origins with passives and 2 abilities each, chest GUI, cooldowns, all powers in config, Bedrock support |
 | [HomesPlus](minecraft-homesplus) | Java 21, Paper/Spigot 1.21 | Commands, permissions-based limits, warmup/cooldown, YAML storage, config messages |
 | [Ticket Bot](discord-ticket-bot) | Python, discord.py 2 | Persistent buttons, private ticket channels, transcripts to a log channel |
 | [Supplier → Shopify import](shopify-supplier-import) | Python | Messy supplier CSV → clean Shopify import with variants, markup and stock |

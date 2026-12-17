@@ -1,0 +1,174 @@
+# KothOrigins config. Everything here is editable, then run /origin reload.
+#
+# Ability types:
+#   PROJECTILE  projectile: SMALL_FIREBALL | FIREBALL | SNOWBALL | WIND_CHARGE, speed, explosion-power, incendiary
+#   DASH        power, lift                (horizontal burst where you look)
+#   LEAP        forward, up                (jump high)
+#   BLINK       distance                   (teleport to where you look, stops before walls)
+#   SHOCKWAVE   radius, damage, knockback, up   (hits everything around you)
+#   EFFECTS     self-effects, area-effects, radius   (potion effects, "name:amplifier:seconds")
+# Every ability also takes: name, cooldown (seconds), sound (e.g. entity.blaze.shoot),
+#   particle (Bukkit Particle name, e.g. FLAME), particle-count, no-fall-seconds.
+# Passive effects are "name:amplifier" and stay on while the player has the origin.
+
+settings:
+  open-menu-on-first-join: true
+  # false = the first pick is final unless the player has kothorigins.change
+  allow-players-to-change: false
+  # minutes between changes for players who are allowed to change (0 = no wait)
+  change-cooldown-minutes: 30
+  # Java: F = ability 1, Shift+F = ability 2
+  use-swap-hand-key: true
+  ability-item:
+    # who gets the power item (right-click = ability 1, Shift+right-click = ability 2)
+    # all | bedrock | none   ("bedrock" needs Floodgate)
+    give-to: bedrock
+    material: NETHER_STAR
+    slot: 8
+    name: "&6&lOrigin Power"
+    lore:
+      - "&7Right-click: &fability 1"
+      - "&7Shift + right-click: &fability 2"
+
+messages:
+  prefix: "&8[&6Origins&8] &r"
+  menu-title: "&8Choose your origin"
+  chosen: "&aYou are now %origin%&a!"
+  no-origin: "&cPick an origin first: &f/origin"
+  cannot-change: "&cYour origin is locked in."
+  change-cooldown: "&cYou can change your origin again in &f%minutes% min&c."
+  on-cooldown: "&c%ability% &7ready in &f%seconds%s"
+  used: "&a%ability%!"
+  blink-blocked: "&cNo room to blink there."
+  reloaded: "&aConfig reloaded: %count% origins."
+  unknown-origin: "&cUnknown origin. Options: &f%list%"
+  player-not-found: "&cPlayer not found."
+  set-other: "&aSet %player%'s origin to %origin%&a."
+  reset-other: "&aReset %player%'s origin."
+  info: "&7Origin: %origin% &8| &71: &f%a1% &8| &72: &f%a2%"
+
+origins:
+  blaze:
+    name: "&6Blaze"
+    icon: BLAZE_POWDER
+    description:
+      - "&7Born in the Nether."
+      - "&7Passive: &ffire immunity"
+    passive-effects:
+      - "fire_resistance:0"
+    abilities:
+      primary:
+        name: "Fireball"
+        type: PROJECTILE
+        cooldown: 6
+        projectile: SMALL_FIREBALL
+        speed: 1.8
+        sound: entity.blaze.shoot
+        particle: FLAME
+        particle-count: 15
+      secondary:
+        name: "Flame Dash"
+        type: DASH
+        cooldown: 10
+        power: 1.9
+        lift: 0.3
+        no-fall-seconds: 3
+        sound: item.firecharge.use
+        particle: FLAME
+        particle-count: 40
+
+  phantom:
+    name: "&5Phantom"
+    icon: PHANTOM_MEMBRANE
+    description:
+      - "&7Moves between shadows."
+      - "&7Passive: &fnight vision"
+    passive-effects:
+      - "night_vision:0"
+    abilities:
+      primary:
+        name: "Blink"
+        type: BLINK
+        cooldown: 8
+        distance: 12
+        no-fall-seconds: 3
+        sound: entity.enderman.teleport
+        particle: PORTAL
+        particle-count: 60
+      secondary:
+        name: "Smoke Veil"
+        type: EFFECTS
+        cooldown: 25
+        radius: 6
+        self-effects:
+          - "invisibility:0:6"
+          - "speed:1:6"
+        area-effects:
+          - "blindness:0:3"
+        sound: block.fire.extinguish
+        particle: LARGE_SMOKE
+        particle-count: 80
+
+  titan:
+    name: "&7Titan"
+    icon: IRON_CHESTPLATE
+    description:
+      - "&7Slow, but very hard to kill."
+      - "&7Passive: &fresistance I, slowness I"
+    passive-effects:
+      - "resistance:0"
+      - "slowness:0"
+    abilities:
+      primary:
+        name: "Ground Slam"
+        type: SHOCKWAVE
+        cooldown: 12
+        radius: 5
+        damage: 6
+        knockback: 1.4
+        up: 0.5
+        sound: entity.generic.explode
+        particle: EXPLOSION
+        particle-count: 3
+      secondary:
+        name: "Second Wind"
+        type: EFFECTS
+        cooldown: 45
+        self-effects:
+          - "instant_health:1:1"
+          - "regeneration:1:5"
+          - "absorption:1:15"
+        sound: entity.player.levelup
+        particle: HEART
+        particle-count: 12
+
+  frost:
+    name: "&bFrost"
+    icon: BLUE_ICE
+    description:
+      - "&7Cold and quick."
+      - "&7Passive: &fspeed I"
+    passive-effects:
+      - "speed:0"
+    abilities:
+      primary:
+        name: "Frost Nova"
+        type: EFFECTS
+        cooldown: 15
+        radius: 6
+        area-effects:
+          - "slowness:2:4"
+          - "weakness:0:4"
+        sound: block.glass.break
+        particle: SNOWFLAKE
+        particle-count: 120
+      secondary:
+        name: "Ice Leap"
+        type: LEAP
+        cooldown: 8
+        forward: 1.2
+        up: 1.1
+        no-fall-seconds: 5
+        sound: entity.player.attack.sweep
+        particle: CLOUD
+        particle-count: 25

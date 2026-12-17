@@ -1,0 +1,23 @@
+name: KothOrigins
+version: '${project.version}'
+main: dev.kothorigins.KothOrigins
+api-version: '1.21'
+softdepend: [floodgate]
+description: Origins / superpowers for SMP and KOTH servers. Java and Bedrock (Geyser) friendly.
+commands:
+  origin:
+    description: Pick your origin or see its powers
+    usage: /origin [info|set|reset|reload]
+    aliases: [origins]
+  ability:
+    description: Use an origin ability (handy for Bedrock players)
+    usage: /ability <1|2>
+permissions:
+  kothorigins.use:
+    default: true
+  kothorigins.change:
+    description: Pick a new origin after the first one
+    default: op
+  kothorigins.admin:
+    description: /origin set, reset and reload
+    default: op

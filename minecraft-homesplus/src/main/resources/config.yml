@@ -1,0 +1,24 @@
+# Default number of homes. Give more with permission homesplus.limit.<number>, e.g. homesplus.limit.5
+default-limit: 2
+# Seconds the player must stand still before teleporting (0 = instant)
+warmup-seconds: 3
+# Seconds between /home uses (0 = none)
+cooldown-seconds: 30
+# Name used when the player doesn't type one
+default-home-name: home
+
+messages:
+  prefix: "&8[&aHomes&8] &7"
+  set: "Home &a{name}&7 saved."
+  limit: "You can have &c{limit}&7 homes. Delete one first with &f/delhome <name>&7."
+  deleted: "Home &a{name}&7 deleted."
+  not-found: "You have no home called &c{name}&7."
+  none: "You have no homes yet. Use &f/sethome&7."
+  list: "Your homes ({count}/{limit}): &a{homes}"
+  warmup: "Teleporting in &a{seconds}&7s, don't move..."
+  cancelled: "&cTeleport cancelled because you moved or took damage."
+  cooldown: "Wait &c{seconds}&7s before using /home again."
+  teleported: "Welcome home."
+  world-missing: "&cThat home's world isn't loaded."
+  players-only: "Only players can use this."
+  bad-name: "&cUse letters, numbers, - or _ (max 16)."

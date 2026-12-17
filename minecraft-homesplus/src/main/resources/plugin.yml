@@ -1,0 +1,27 @@
+name: HomesPlus
+version: '${project.version}'
+main: dev.homesplus.HomesPlus
+api-version: '1.21'
+description: Named homes with per-rank limits, warmup and cooldown.
+commands:
+  sethome:
+    description: Save a home where you stand
+    usage: /sethome [name]
+  home:
+    description: Teleport to a home
+    usage: /home [name]
+  delhome:
+    description: Delete a home
+    usage: /delhome <name>
+  homes:
+    description: List your homes
+    usage: /homes
+permissions:
+  homesplus.use:
+    default: true
+  homesplus.bypass.warmup:
+    default: op
+  homesplus.bypass.cooldown:
+    default: op
+  homesplus.limit.unlimited:
+    default: op

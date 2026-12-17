@@ -1,0 +1,6 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Requires Shipping,Variant Taxable,Image Src,Image Position,Status
+classic-cotton-tee,Classic Cotton Tee,<p>Soft 100% cotton tee.</p>,Northwind,,T-Shirts,"Northwind, T-Shirts",TRUE,Color,Black,Size,S,TS-100-BLK-S,shopify,24,deny,manual,16.99,TRUE,TRUE,https://example.com/img/ts100-blk.jpg,1,active
+classic-cotton-tee,,,,,,,,,Black,,M,TS-100-BLK-M,shopify,0,deny,manual,16.99,TRUE,TRUE,,,
+classic-cotton-tee,,,,,,,,,White,,M,TS-100-WHT-M,shopify,13,deny,manual,16.99,TRUE,TRUE,https://example.com/img/ts100-wht.jpg,2,
+enamel-camp-mug,Enamel Camp Mug,"<p>Enamel mug, 350 ml.</p>",Trailhead,,Kitchen,"Trailhead, Kitchen",TRUE,Title,Default Title,,,MG-220,shopify,56,deny,manual,9.99,TRUE,TRUE,https://example.com/img/mg220.jpg,1,active
+zip-hoodie,Zip Hoodie,<p>Brushed fleece zip hoodie.</p>,Northwind,,Hoodies,"Northwind, Hoodies",TRUE,Color,Grey,Size,L,HD-300-GRY-L,shopify,7,deny,manual,41.99,TRUE,TRUE,https://example.com/img/hd300.jpg,1,active

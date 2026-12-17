@@ -1,0 +1,6 @@
+SKU;Product Name;Brand;Category;Colour;Size;Wholesale Price;Stock;Image URL;Description
+TS-100-BLK-S;Classic Cotton Tee;Northwind;T-Shirts;Black;S;7,50;24;https://example.com/img/ts100-blk.jpg;Soft 100% cotton tee.
+TS-100-BLK-M;Classic Cotton Tee;Northwind;T-Shirts;Black;M;7,50;0;https://example.com/img/ts100-blk.jpg;Soft 100% cotton tee.
+TS-100-WHT-M;Classic Cotton Tee;Northwind;T-Shirts;White;M;7,50;13;https://example.com/img/ts100-wht.jpg;Soft 100% cotton tee.
+MG-220;Enamel Camp Mug;Trailhead;Kitchen;;;4,20;56;https://example.com/img/mg220.jpg;Enamel mug, 350 ml.
+HD-300-GRY-L;Zip Hoodie;Northwind;Hoodies;Grey;L;18,90;7;https://example.com/img/hd300.jpg;Brushed fleece zip hoodie.
